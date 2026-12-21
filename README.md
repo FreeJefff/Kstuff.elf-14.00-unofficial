@@ -9,8 +9,8 @@ I used the original source code and compiled it into an `.elf` payload for PS5 i
 The compilation and ELF packaging were done by me. The original code and development belong to their respective authors and contributors.
 
 ## Credits
-- Original Kstuff NG project: [mja00/kstuff-ng](https://github.com/mja00/kstuff-ng)
-- All original developers and contributors.
+- Original Kstuff-unofficial NG project: [mja00/kstuff-ng](https://github.com/mja00/kstuff-ng)
+- Full credit goes to the original creators, developers and contributors.
 
 ## Installation / Usage
 
