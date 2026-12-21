@@ -1,6 +1,6 @@
-# Kstaff – PS5 FW 14.00 (Unofficial Custom Build)
+# Kstuff – PS5 FW 14.00 (Unofficial Custom Build)
 
-This is an unofficial custom build of **kstaff NG**, based on the original source code:
+This is an unofficial custom build of **kstuff NG**, based on the original source code:
 
 **Original repository:** https://github.com/mja00/kstuff-ng/tree/feat/14.00-no-tf
 
@@ -9,7 +9,7 @@ I used the original source code and compiled it into an `.elf` payload for PS5 i
 The compilation and ELF packaging were done by me. The original code and development belong to their respective authors and contributors.
 
 ## Credits
-- Original kstaff-unofficial NG project: [mja00/kstuff-ng](https://github.com/mja00/kstuff-ng)
+- Original kstuff-unofficial NG project: [mja00/kstuff-ng](https://github.com/mja00/kstuff-ng)
 - Kstuff is the result of the work and contributions of the original developers: sleirsgoevy, EchoStretch, AsakuraFuuko, drakmor, ArkSama, zecoxao, flatz, idlesauce, buzzer-re, Al-Azif and Pharaoh2k.
 
 All credit for kstaff and its development belongs to them. I only compiled the source code( from 
