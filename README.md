@@ -10,7 +10,12 @@ The compilation and ELF packaging were done by me. The original code and develop
 
 ## Credits
 - Original Kstuff-unofficial NG project: [mja00/kstuff-ng](https://github.com/mja00/kstuff-ng)
-- Full credit goes to the original creators, developers and contributors.
+- Kstuff is the result of the work and contributions of the original developers: sleirsgoevy, EchoStretch, AsakuraFuuko, drakmor, ArkSama, zecoxao, flatz, idlesauce, buzzer-re, Al-Azif and Pharaoh2k.
+
+All credit for Kstuff and its development belongs to them. I only compiled the source code( from 
+mja00)  into this custom ELF build.
+
+Special thanks to everyone else who contributed to the project. Apologies to anyone I haven't mentioned or tagged!
 
 ## Installation / Usage
 
